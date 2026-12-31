@@ -1,0 +1,9 @@
+DrakeVPN uses an unmodified sing-box v1.14.12 executable, distributed by SagerNet.
+Source and license (GPL-3.0-or-later with additional conditions)
+https://github.com/SagerNet/sing-box/tree/v1.14.12
+See LICENSE in this folder.
+
+GeoIP data via SagerNet/sing-geoip (rule-set commit c948ee42f8a031c96bda72b172dc97a9906083d5)
+https://github.com/SagerNet/sing-geoip
+IP geolocation by DB-IP (https://db-ip.com/), CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
